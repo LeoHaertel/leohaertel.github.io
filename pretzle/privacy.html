@@ -41,18 +41,19 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:40px}
 
 <h2>Welche Daten verarbeitet werden</h2>
 <ul>
-  <li><strong>Auf deinem Gerät:</strong> Spielername, Heimatstadt, dein gezeichneter Charakter, Spielstände, Statistik, Einstellungen und eine zufällig erzeugte Spieler-ID werden lokal auf deinem iPhone gespeichert.</li>
+  <li><strong>Auf deinem Gerät:</strong> Spielername, Heimatstadt, dein gezeichneter Charakter, die Länder, die du als bereist markierst, Spielstände, Statistik, Einstellungen und eine zufällig erzeugte Spieler-ID werden lokal auf deinem iPhone gespeichert.</li>
   <li><strong>Über iCloud (CloudKit), wenn du online spielst und bei iCloud angemeldet bist:</strong>
     <ul>
       <li>deine zufällige Spieler-ID (keine Apple-ID, keine E-Mail-Adresse, keine Telefonnummer),</li>
       <li>dein selbst gewählter Spielername und die von dir eingegebene Heimatstadt,</li>
       <li>falls du einen Charakter als Profilbild gestaltest: sein Aussehen (zum Beispiel Hautton, Frisur, Haar- und Augenfarbe, Bart, Brille, Kleidung und Hintergrund). Das ist eine Zeichnung aus Bausteinen, kein Foto, und sie muss dir nicht ähnlich sehen,</li>
       <li>deine Tagesergebnisse (Punkte, Ergebnisübersicht) und deine Antworten auf die Tagesfragen,</li>
+      <li>dein Fortschritt auf der Weltreise (Gesamtkilometer und Heimatstadt), wenn du in einer Gruppe bist,</li>
       <li>bei Gruppen: Gruppencode, Gruppenname, Gruppen-Emoji und wer die Gruppe gegründet hat,</li>
       <li>bei Duellen: Duell-Code, Spielername, Spieler-ID, gewählte Kategorie, Punkte und Antworten jeder Runde,</li>
       <li>beim Anstupsen: dein Spielername, der Tag und die Spieler-IDs von dir und der angestupsten Person.</li>
     </ul>
-    Diese Daten liegen in der öffentlichen CloudKit-Datenbank der App auf Servern von Apple. Wer den Gruppencode kennt und der Gruppe beitritt, sieht Namen, Heimatstadt, Charakter, Ergebnisse und Antworten der anderen Mitglieder. Bei einem Duell sehen beide Spieler Namen, Punkte und Antworten des anderen. Wähle deshalb einen Spielernamen, den andere sehen dürfen; dein echter Name ist nicht nötig. Ich selbst werte diese Daten nicht aus und gebe sie nicht weiter.</li>
+    Diese Daten liegen in der öffentlichen CloudKit-Datenbank der App auf Servern von Apple. Wer den Gruppencode kennt und der Gruppe beitritt, sieht Namen, Heimatstadt, Charakter, Reisefortschritt, Ergebnisse und Antworten der anderen Mitglieder. Bei einem Duell sehen beide Spieler Namen, Punkte und Antworten des anderen. Wähle deshalb einen Spielernamen, den andere sehen dürfen; dein echter Name ist nicht nötig. Ich selbst werte diese Daten nicht aus und gebe sie nicht weiter.</li>
   <li><strong>Mitteilungen:</strong> Wenn du es erlaubst, plant die App eine tägliche Erinnerung lokal auf deinem Gerät. Außerdem kannst du eine Mitteilung bekommen, wenn ein Mitglied deiner Gruppe seine Tagesrunde gespielt hat, dich anstupst oder du in einem Duell an der Reihe bist. Dafür legt die App bei Apple ein CloudKit-Abo an, die Zustellung läuft über Apples Push-Dienst. Du kannst Mitteilungen jederzeit in den iOS-Einstellungen abschalten.</li>
   <li><strong>Teilen:</strong> Wenn du eine Einladung, eine Erinnerung oder dein Ergebnis teilst, nutzt die App das iOS-Teilen-Menü. Was du verschickst und an wen, entscheidest du selbst in der jeweiligen App.</li>
 </ul>
@@ -72,7 +73,7 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:40px}
   <li>Lokale Daten bleiben, bis du die App löschst.</li>
   <li>Wenn du eine Gruppe verlässt, wird deine Mitgliedschaft in dieser Gruppe gelöscht.</li>
   <li>Deine Ergebnisse in iCloud bleiben gespeichert, damit Ranglisten und Wochenwertungen stimmen, bis du sie löschst.</li>
-  <li><strong>Alles löschen:</strong> In der App unter Einstellungen › „Meine Daten löschen“ werden dein Charakter, deine Ergebnisse, Antworten, Duellrunden, Anstupser, Gruppen-Mitgliedschaften und Mitteilungs-Abos in iCloud sowie alle Daten auf dem Gerät gelöscht. Von dir gegründete Gruppen bleiben für die anderen Mitglieder bestehen (nur Gruppenname, Emoji und deine zufällige Spieler-ID). Wenn das Löschen in der App nicht klappt, schreib mir an die oben genannte E-Mail-Adresse mit deinem Spielernamen und, wenn möglich, deiner Gruppe.</li>
+  <li><strong>Alles löschen:</strong> In der App unter Einstellungen › „Meine Daten löschen“ werden dein Charakter, dein Reisefortschritt, deine Ergebnisse, Antworten, Duellrunden, Anstupser, Gruppen-Mitgliedschaften und Mitteilungs-Abos in iCloud sowie alle Daten auf dem Gerät gelöscht. Von dir gegründete Gruppen bleiben für die anderen Mitglieder bestehen (nur Gruppenname, Emoji und deine zufällige Spieler-ID). Wenn das Löschen in der App nicht klappt, schreib mir an die oben genannte E-Mail-Adresse mit deinem Spielernamen und, wenn möglich, deiner Gruppe.</li>
 </ul>
 
 <h2>Kinder</h2>
@@ -96,18 +97,19 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:40px}
 
 <h2>What data is processed</h2>
 <ul>
-  <li><strong>On your device:</strong> player name, home city, your drawn character, game progress, statistics, settings and a randomly generated player ID are stored locally on your iPhone.</li>
+  <li><strong>On your device:</strong> player name, home city, your drawn character, the countries you mark as visited, game progress, statistics, settings and a randomly generated player ID are stored locally on your iPhone.</li>
   <li><strong>Via iCloud (CloudKit), when you play online and are signed in to iCloud:</strong>
     <ul>
       <li>your random player ID (not your Apple ID, email address or phone number),</li>
       <li>the player name you choose and the home city you enter,</li>
       <li>if you design a character as your profile picture: its look (for example skin tone, hairstyle, hair and eye colour, beard, glasses, clothes and background). It is a drawing made of building blocks, not a photo, and it does not have to look like you,</li>
       <li>your daily results (points, result summary) and your answers to the daily questions,</li>
+      <li>your progress on the world tour (total kilometres and home city) if you are in a group,</li>
       <li>for groups: group code, group name, group emoji and who created the group,</li>
       <li>for duels: duel code, player name, player ID, chosen category, points and answers of each round,</li>
       <li>for nudges: your player name, the day and the player IDs of you and the person you nudge.</li>
     </ul>
-    This data is kept in the app's public CloudKit database on Apple's servers. Anyone who knows a group code and joins the group can see the names, home cities, characters, results and answers of its members. In a duel, both players see each other's name, points and answers. So choose a player name that others may see; your real name is not needed. I do not analyse this data and do not share it with anyone.</li>
+    This data is kept in the app's public CloudKit database on Apple's servers. Anyone who knows a group code and joins the group can see the names, home cities, characters, tour progress, results and answers of its members. In a duel, both players see each other's name, points and answers. So choose a player name that others may see; your real name is not needed. I do not analyse this data and do not share it with anyone.</li>
   <li><strong>Notifications:</strong> if you allow it, the app schedules a daily reminder locally on your device. You can also be notified when a member of your group has played their daily round, nudges you, or when it is your turn in a duel. For this the app creates a CloudKit subscription at Apple, and delivery goes through Apple's push service. You can turn notifications off at any time in iOS Settings.</li>
   <li><strong>Sharing:</strong> when you share an invitation, a reminder or your result, the app uses the iOS share sheet. You decide what you send and to whom in the app you pick.</li>
 </ul>
@@ -127,7 +129,7 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:40px}
   <li>Local data stays until you delete the app.</li>
   <li>When you leave a group, your membership in that group is deleted.</li>
   <li>Your results in iCloud stay stored so that leaderboards and weekly rankings remain correct, until you delete them.</li>
-  <li><strong>Delete everything:</strong> in the app, Settings › "Meine Daten löschen" deletes your character, results, answers, duel rounds, nudges, group memberships and notification subscriptions in iCloud as well as all data on the device. Groups you created remain for the other members (only group name, emoji and your random player ID). If deleting in the app does not work, write to the email address above with your player name and, if possible, your group.</li>
+  <li><strong>Delete everything:</strong> in the app, Settings › "Meine Daten löschen" deletes your character, tour progress, results, answers, duel rounds, nudges, group memberships and notification subscriptions in iCloud as well as all data on the device. Groups you created remain for the other members (only group name, emoji and your random player ID). If deleting in the app does not work, write to the email address above with your player name and, if possible, your group.</li>
 </ul>
 
 <h2>Children</h2>
