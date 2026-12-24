@@ -53,6 +53,7 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:40px}
       <li>bei Gruppen: Gruppencode, Gruppenname, Gruppen-Emoji und wer die Gruppe gegründet hat,</li>
       <li>bei Duellen: Duell-Code, Spielername, Spieler-ID, gewählte Kategorie, Punkte und Antworten jeder Runde,</li>
       <li>beim Anstupsen: dein Spielername, der Tag und die Spieler-IDs von dir und der angestupsten Person.</li>
+      <li>Deine Antworten bei „Nischigste Antwort“ werden ohne deinen Namen gezählt, um echte Anteile zu berechnen.</li>
     </ul>
     Diese Daten liegen in der öffentlichen CloudKit-Datenbank der App auf Servern von Apple. Wer den Gruppencode kennt und der Gruppe beitritt, sieht Namen, Heimatstadt, Charakter, Reisefortschritt, Ergebnisse und Antworten der anderen Mitglieder. Bei einem Duell sehen beide Spieler Namen, Punkte und Antworten des anderen. Wähle deshalb einen Spielernamen, den andere sehen dürfen; dein echter Name ist nicht nötig. Ich selbst werte diese Daten nicht aus und gebe sie nicht weiter.</li>
   <li><strong>Mitteilungen:</strong> Wenn du es erlaubst, plant die App eine tägliche Erinnerung lokal auf deinem Gerät. Außerdem kannst du eine Mitteilung bekommen, wenn ein Mitglied deiner Gruppe seine Tagesrunde gespielt hat, dich anstupst oder du in einem Duell an der Reihe bist. Dafür legt die App bei Apple ein CloudKit-Abo an, die Zustellung läuft über Apples Push-Dienst. Du kannst Mitteilungen jederzeit in den iOS-Einstellungen abschalten.</li>
@@ -111,6 +112,7 @@ footer{font-size:14px;color:var(--muted);text-align:center;margin-top:40px}
       <li>for groups: group code, group name, group emoji and who created the group,</li>
       <li>for duels: duel code, player name, player ID, chosen category, points and answers of each round,</li>
       <li>for nudges: your player name, the day and the player IDs of you and the person you nudge.</li>
+      <li>Your answers to "Nischigste Antwort" (most niche answer) are counted without your name to calculate real shares.</li>
     </ul>
     This data is kept in the app's public CloudKit database on Apple's servers. Anyone who knows a group code and joins the group can see the names, home cities, characters, tour progress, results and answers of its members. In a duel, both players see each other's name, points and answers. So choose a player name that others may see; your real name is not needed. I do not analyse this data and do not share it with anyone.</li>
   <li><strong>Notifications:</strong> if you allow it, the app schedules a daily reminder locally on your device. You can also be notified when a member of your group has played their daily round, nudges you, or when it is your turn in a duel. For this the app creates a CloudKit subscription at Apple, and delivery goes through Apple's push service. You can turn notifications off at any time in iOS Settings.</li>
